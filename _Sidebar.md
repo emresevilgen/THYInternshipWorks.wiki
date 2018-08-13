@@ -1,1 +1,0 @@
-My Custom String Implementation: [Source Code](https://github.com/emresevilgen/THYInternshipWorks/blob/master/src/main/java/BasicExamples/CustomString.java)
