@@ -1,1 +1,1 @@
-Welcome to the THYInternshipWorks wiki!
+Welcome to my THY Internship Works wiki!
